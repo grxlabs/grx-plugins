@@ -75,7 +75,7 @@ Check with `codex mcp list` or `/mcp`. In the IDE extension and the app, the ser
 
 #### Any other MCP client
 
-Add the MCP server URL above with OAuth and sign in with your Gym Rank X Business account.
+Add the MCP server URL above with OAuth and sign in with your Gym Rank X Business account. Only clients that run on your computer and sign in through a local callback (`localhost`) are accepted; other web-hosted assistants are not supported yet.
 
 ### Try it
 
