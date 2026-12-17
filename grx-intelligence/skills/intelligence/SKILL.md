@@ -31,6 +31,7 @@ One required page per job, then its checklist in references/; open other pages o
 - Alerts ("me avise quando..."): alerts.md. references/analysis.md
 - Friendly names of fields (data dictionary): data-dictionary.md. references/dictionary.md
 - Identity, pending records, conflicts, merges: concepts/people-and-identity.md. references/identity.md
+- Gym Rank X engagement (check-ins, app use, challenges) or crossing it with another base: the read-only native sources GRX · Pessoas and GRX · Atividade, concepts/grx-sources.md.
 - A source with errors, paused, stale or wrong: observability/runs-and-logs.md. references/diagnosis.md
 
 ## Non-negotiable
