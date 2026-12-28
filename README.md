@@ -43,9 +43,9 @@ Or, inside a session: `/plugin marketplace add grxlabs/grx-plugins`, then `/plug
 
 #### Claude on the web, desktop and mobile, and Cowork (Free, Pro, Max)
 
-1. Open **Customize > Plugins**, choose **Add marketplace** and enter `grxlabs/grx-plugins`.
+1. Open [claude.ai/customize/plugins](https://claude.ai/customize/plugins), choose **Add**, then add a marketplace from a repository, and paste `https://github.com/grxlabs/grx-plugins`.
 2. Install **grx-intelligence**.
-3. On the plugin's **Connectors** tab, connect **gym-rank-x** and sign in with your Gym Rank X Business account.
+3. On the plugin's page, connect **gym-rank-x** and sign in with your Gym Rank X Business account.
 
 Only want the tools? **Customize > Connectors > Add > Add custom connector**, name it `Gym Rank X` and paste the MCP server URL above.
 
@@ -132,9 +132,9 @@ Ou, dentro de uma sessão: `/plugin marketplace add grxlabs/grx-plugins` e depoi
 
 #### Claude na web, no desktop e no celular, e Cowork (Free, Pro, Max)
 
-1. Abra **Customize > Plugins**, escolha **Add marketplace** e digite `grxlabs/grx-plugins`.
+1. Abra [claude.ai/customize/plugins](https://claude.ai/customize/plugins), escolha **Adicionar > Marketplace > Adicionar de um repositório** e cole `https://github.com/grxlabs/grx-plugins`.
 2. Instale o **grx-intelligence**.
-3. Na aba **Connectors** do plugin, conecte o **gym-rank-x** e entre com a sua conta do Gym Rank X Business.
+3. Na página do plugin, conecte o **gym-rank-x** e entre com a sua conta do Gym Rank X Business.
 
 Só quer as ferramentas? **Customize > Connectors > Add > Add custom connector**, nome `Gym Rank X` e cole a URL do servidor MCP acima.
 
