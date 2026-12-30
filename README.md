@@ -25,7 +25,9 @@ Bring your HR data into Gym Rank X Business Intelligence and analyze it in conve
 | Claude Code | yes | yes | yes |
 | Claude Cowork | yes | yes | yes |
 | Claude chat (web, desktop, mobile) | yes | yes | no |
-| ChatGPT, Codex, other MCP clients | yes | no | no |
+| Codex | yes | yes | no |
+| ChatGPT Business and Enterprise (plugin imported by the admin) | yes | yes | no |
+| ChatGPT personal, other MCP clients | yes | no | no |
 
 Where the skill does not load, the assistant can follow the same procedures from the [documentation for agents](https://business.gymrankx.com/docs/intelligence/llms.txt).
 
@@ -53,21 +55,30 @@ Only want the tools? **Customize > Connectors > Add > Add custom connector**, na
 
 - An **Owner** adds the connector once for everyone: **Organization settings > Connectors > Add > Custom**, type **Web**, name `Gym Rank X`, the MCP server URL above, then **Add**.
 - Each member connects with their own account: **Customize > Connectors**, find **Gym Rank X** (label **Custom**) and click **Connect**.
-- For the skill and the agents, each member adds the marketplace in **Customize > Plugins**, as above, if the organization allows personal marketplaces.
+- Each member then installs the plugin: open [claude.ai/customize/plugins](https://claude.ai/customize/plugins), add the marketplace `https://github.com/grxlabs/grx-plugins` as above and install **grx-intelligence**, if the organization allows personal marketplaces.
 
-#### ChatGPT (web, desktop, Business and Enterprise workspaces)
+#### ChatGPT Business and Enterprise
+
+1. A workspace admin opens [admin.openai.com](https://admin.openai.com), goes to **Plugins > Add > Import marketplace** and pastes `https://github.com/grxlabs/grx-plugins` as the **Source**.
+2. Each member opens [chatgpt.com/plugins](https://chatgpt.com/plugins), finds **grx-intelligence** under **Your workspace** and installs it.
+3. Sign in with your Gym Rank X Business account.
+
+If the plugin is marked **Desktop only**, use the ChatGPT desktop app.
+
+#### ChatGPT (personal account)
 
 1. Open [chatgpt.com/plugins](https://chatgpt.com/plugins), click **+** and choose **Add custom MCP server**.
 2. Name it `Gym Rank X` and paste the MCP server URL above as the **Server URL**.
 3. Authentication: **OAuth**. Accept the warning and choose **Create as a plugin**.
 4. Install the plugin and sign in with your Gym Rank X Business account.
 
-In Business and Enterprise workspaces, admins decide who can add custom MCP servers; if you don't see the option, ask your workspace admin. ChatGPT asks for confirmation before tools that change data.
+ChatGPT asks for confirmation before tools that change data.
 
 #### Codex (CLI, IDE extension and app)
 
 ```
-codex mcp add gym-rank-x --url https://srv01.gymrankx.com/api/business/mcp
+codex plugin marketplace add grxlabs/grx-plugins
+codex plugin add grx-intelligence@gymrankx
 codex mcp login gym-rank-x
 ```
 
@@ -114,7 +125,9 @@ Leve os dados de RH para a Inteligência do Gym Rank X Business e analise conver
 | Claude Code | sim | sim | sim |
 | Claude Cowork | sim | sim | sim |
 | Chat do Claude (web, desktop, celular) | sim | sim | não |
-| ChatGPT, Codex, outros clientes MCP | sim | não | não |
+| Codex | sim | sim | não |
+| ChatGPT Business e Enterprise (plugin importado pelo admin) | sim | sim | não |
+| ChatGPT pessoal, outros clientes MCP | sim | não | não |
 
 Onde a skill não carrega, o assistente segue os mesmos procedimentos pela [documentação para agentes](https://business.gymrankx.com/docs/intelligence/llms.txt).
 
@@ -142,21 +155,30 @@ Só quer as ferramentas? **Customize > Connectors > Add > Add custom connector**
 
 - Um **Owner** adiciona o conector uma vez para todos: **Organization settings > Connectors > Add > Custom**, tipo **Web**, nome `Gym Rank X`, a URL do servidor MCP acima e **Add**.
 - Cada pessoa conecta com a própria conta: **Customize > Connectors**, encontre **Gym Rank X** (etiqueta **Custom**) e clique em **Connect**.
-- Para a skill e os agentes, cada pessoa adiciona o marketplace em **Customize > Plugins**, como acima, se a organização permitir marketplaces pessoais.
+- Depois, cada pessoa instala o plugin: abre [claude.ai/customize/plugins](https://claude.ai/customize/plugins), adiciona o marketplace `https://github.com/grxlabs/grx-plugins` como acima e instala o **grx-intelligence**, se a organização permitir marketplaces pessoais.
 
-#### ChatGPT (web, desktop e workspaces Business e Enterprise)
+#### ChatGPT Business e Enterprise
+
+1. O admin do workspace abre [admin.openai.com](https://admin.openai.com), vai em **Plugins > Add > Import marketplace** e cola `https://github.com/grxlabs/grx-plugins` em **Source**.
+2. Cada pessoa abre [chatgpt.com/plugins](https://chatgpt.com/plugins), encontra o **grx-intelligence** em **Your workspace** e instala.
+3. Entre com a sua conta do Gym Rank X Business.
+
+Se o plugin aparecer como **Desktop only**, use o app do ChatGPT para computador.
+
+#### ChatGPT (conta pessoal)
 
 1. Abra [chatgpt.com/plugins](https://chatgpt.com/plugins), clique em **+** e escolha **Add custom MCP server**.
 2. Dê o nome `Gym Rank X` e cole a URL do servidor MCP acima em **Server URL**.
 3. Autenticação: **OAuth**. Aceite o aviso e escolha **Create as a plugin**.
 4. Instale o plugin e entre com a sua conta do Gym Rank X Business.
 
-Nos workspaces Business e Enterprise, quem administra decide quem pode adicionar servidores MCP próprios; se a opção não aparecer, peça ao administrador do workspace. O ChatGPT pede confirmação antes de ferramentas que alteram dados.
+O ChatGPT pede confirmação antes de ferramentas que alteram dados.
 
 #### Codex (CLI, extensão de IDE e app)
 
 ```
-codex mcp add gym-rank-x --url https://srv01.gymrankx.com/api/business/mcp
+codex plugin marketplace add grxlabs/grx-plugins
+codex plugin add grx-intelligence@gymrankx
 codex mcp login gym-rank-x
 ```
 
